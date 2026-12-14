@@ -273,3 +273,30 @@ html{scroll-padding-block:100px 90px}
 .social-links a:focus-visible {
   background: var(--surface-lav);
 }
+
+.review-hero, .review-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+}
+.review-layout { align-items: start; }
+.review-layout h2 { margin-top: 0; }
+.review-story {
+  margin: 16px 0 0;
+  padding: clamp(20px, 3vw, 32px);
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.review-story h3 { margin: 0; }
+.review-story blockquote {
+  margin: 16px 0;
+  padding-inline-start: 16px;
+  border-inline-start: 3px solid var(--lav);
+}
+.review-story blockquote p { margin: 0; }
+.review-story figcaption { color: var(--muted); font-size: .9rem; }
+@media (max-width: 760px) {
+  .review-hero, .review-layout { grid-template-columns: minmax(0, 1fr); }
+}
