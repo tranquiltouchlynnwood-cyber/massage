@@ -300,3 +300,15 @@ html{scroll-padding-block:100px 90px}
 @media (max-width: 760px) {
   .review-hero, .review-layout { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Transparent 60-minute massage pricing: payment method and billing policy. */
+.massage-pricing{margin:18px 0 22px;padding:clamp(14px,2vw,20px);border:1px solid #d9dce9;border-radius:16px;background:#fff;box-shadow:0 8px 25px rgba(28,50,66,.055);color:var(--navy)}
+.massage-pricing .massage-pricing-title{margin:0 0 10px;font-weight:850;font-size:16px;color:var(--navy)}
+.massage-pricing-rates{margin:0;padding:0}
+.massage-pricing-rates > div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.massage-pricing-rates dt{font-size:14px;font-weight:750;line-height:1.4}
+.massage-pricing-rates dt small{display:block;margin-top:2px;font-size:12px;font-weight:700;color:var(--lav-deep)}
+.massage-pricing-rates dd{margin:0;text-align:right;font-size:24px;font-weight:850;line-height:1.2;white-space:nowrap;color:var(--navy);font-variant-numeric:tabular-nums}
+.massage-pricing-rates .standard-rate dt small{color:var(--muted);font-weight:600}
+.massage-pricing .massage-pricing-policy,.massage-pricing .massage-pricing-link{margin:10px 0 0;color:var(--muted);font-size:13px;line-height:1.55}
+.insurance-rate-note{margin:-10px 0 18px;font-size:14px;color:var(--muted)}
