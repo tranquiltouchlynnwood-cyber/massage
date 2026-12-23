@@ -312,3 +312,9 @@ html{scroll-padding-block:100px 90px}
 .massage-pricing-rates .standard-rate dt small{color:var(--muted);font-weight:600}
 .massage-pricing .massage-pricing-policy,.massage-pricing .massage-pricing-link{margin:10px 0 0;color:var(--muted);font-size:13px;line-height:1.55}
 .insurance-rate-note{margin:-10px 0 18px;font-size:14px;color:var(--muted)}
+
+/* Keep the expanded navigation comfortable at desktop widths. */
+@media (min-width:1041px){.desktop-nav{gap:clamp(12px,1.6vw,23px)}.desktop-nav a{white-space:nowrap}}
+@media (min-width:1041px) and (max-width:1180px){.site-header{grid-template-columns:190px 1fr auto;gap:14px}.desktop-nav{gap:14px}}
+
+.content h2[id]{scroll-margin-top:105px}.content li a{text-decoration:underline;text-underline-offset:.18em}.content .service-links{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}

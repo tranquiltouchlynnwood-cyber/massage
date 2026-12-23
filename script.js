@@ -20,3 +20,8 @@ if (header && menu) {
   });
   window.matchMedia('(max-width: 1040px)').addEventListener('change', () => setMenuOpen(false));
 }
+
+// Keep home links usable when previewing an extracted copy locally.
+if (window.location.protocol === "file:") {
+  document.querySelectorAll('a[href="./"]').forEach(link => link.setAttribute("href", "index.html"));
+}
